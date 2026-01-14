@@ -24,3 +24,20 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+/* Custom card stacking - only show at bottom */
+.swiper-cards .swiper-slide {
+  transform-origin: center bottom !important;
+}
+
+.swiper-cards .swiper-slide:not(.swiper-slide-active) {
+  transform: translateY(0) scale(0.95) !important;
+}
+
+.swiper-cards .swiper-slide-next {
+  transform: translateY(15px) scale(0.95) !important;
+}
+
+.swiper-cards .swiper-slide-next + .swiper-slide {
+  transform: translateY(30px) scale(0.90) !important;
+}
